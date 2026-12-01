@@ -158,5 +158,85 @@
     "sourceName": "Pew Research Center, 2024",
     "citationUrl": "https://www.pewresearch.org/internet/2024/03/11/how-teens-and-parents-approach-screen-time/",
     "category": "Well-being"
+  },
+  {
+    "id": "stat_21",
+    "headline": "Correlation between heavier short-form video use and poorer attention (and r = -0.41 for inhibitory control) across 71 studies covering 98,299 participants.",
+    "statistic": "r = -0.38",
+    "sourceName": "Nguyen et al., Psychological Bulletin (APA), 2025",
+    "citationUrl": "https://psycnet.apa.org/doi/10.1037/bul0000498",
+    "category": "Focus"
+  },
+  {
+    "id": "stat_22",
+    "headline": "Of U.S. teens (ages 13–17) have used AI companion apps at least once, and 52% use them regularly.",
+    "statistic": "72%",
+    "sourceName": "Common Sense Media, July 2025",
+    "citationUrl": "https://www.commonsensemedia.org/research/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions",
+    "category": "Well-being"
+  },
+  {
+    "id": "stat_23",
+    "headline": "Of U.S. teens say social media has a mostly negative effect on people their age—up sharply from 32% in 2022.",
+    "statistic": "48%",
+    "sourceName": "Pew Research Center, April 2025",
+    "citationUrl": "https://www.pewresearch.org/internet/2025/04/22/teens-social-media-and-mental-health/",
+    "category": "Well-being"
+  },
+  {
+    "id": "stat_24",
+    "headline": "Of over 1,000 websites and mobile apps inspected by 26 global privacy regulators used at least one dark pattern steering users toward less privacy.",
+    "statistic": "97%",
+    "sourceName": "Global Privacy Enforcement Network (GPEN), 2024",
+    "citationUrl": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2024/nr-c_240709/",
+    "category": "Dark Patterns"
+  },
+  {
+    "id": "stat_25",
+    "headline": "Participants in a 4-week controlled study showing heavy voluntary chatbot use correlated with higher loneliness, emotional dependence, and lower real-world socialization.",
+    "statistic": "981",
+    "sourceName": "MIT Media Lab & OpenAI, 2025",
+    "citationUrl": "https://arxiv.org/abs/2503.17473",
+    "category": "Well-being"
+  },
+  {
+    "id": "stat_26",
+    "headline": "Annual global mobile gaming revenue—out-earning PC and console combined—largely driven by free-to-play gacha, energy timers, and microtransaction loops.",
+    "statistic": "$113B+",
+    "sourceName": "Global Games Market Report, 2025",
+    "citationUrl": "https://newzoo.com/resources/trend-reports",
+    "category": "Dark Patterns"
+  },
+  {
+    "id": "stat_27",
+    "headline": "Proposed maximum global annual turnover fine under the EU Digital Fairness Act for blacklisted dark patterns, subscription traps, and manipulative virtual currencies.",
+    "statistic": "Up to 6%",
+    "sourceName": "European Commission Digital Fairness Act, 2025–2026",
+    "citationUrl": "https://commission.europa.eu/law/law-topic/consumer-protection-law/review-eu-consumer-law-digital-fairness_en",
+    "category": "Dark Patterns"
+  },
+  {
+    "id": "stat_28",
+    "headline": "U.S. teens report visiting YouTube or TikTok 'almost constantly' throughout the day.",
+    "statistic": "1 in 5",
+    "sourceName": "Pew Research Center, 2024–2025",
+    "citationUrl": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+    "category": "Screen Time"
+  },
+  {
+    "id": "stat_29",
+    "headline": "Remaining-contract early-termination fee hidden behind fine print in Adobe's 'Annual, Paid Monthly' subscription flow—leading to a landmark FTC dark-patterns lawsuit.",
+    "statistic": "50%",
+    "sourceName": "Federal Trade Commission (FTC), 2024",
+    "citationUrl": "https://www.ftc.gov/news-events/news/press-releases/2024/06/ftc-takes-action-against-adobe-executives-hiding-fees-preventing-consumers-easily-cancelling",
+    "category": "Dark Patterns"
+  },
+  {
+    "id": "stat_30",
+    "headline": "Clinical markers of human attachment (proximity seeking, separation distress, safe haven, secure base) documented in users bonding with AI companion apps.",
+    "statistic": "4 of 4",
+    "sourceName": "Harvard Business School, 2025",
+    "citationUrl": "https://www.library.hbs.edu/working-knowledge",
+    "category": "Well-being"
   }
 ]

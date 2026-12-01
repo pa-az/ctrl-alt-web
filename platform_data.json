@@ -1132,5 +1132,135 @@
       "native_ads": "No display ads or sponsored posts woven into what you are browsing.",
       "nagging_prompts": "It does not chase you with notifications begging you to come back."
     }
+  },
+  {
+    "id": "proton_mail",
+    "name": "Proton Mail",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "End-to-end encrypted email funded by subscriptions, with zero inbox ad scanning or behavioral tracking.",
+    "refuses": {
+      "dynamic_retargeting": "Your email contents are encrypted at rest and never scanned to build an ad-targeting profile.",
+      "privacy_zuckering": "Privacy protections and tracker blocking are turned on by default rather than buried in menus.",
+      "bait_notifications": "Notifications only fire for real messages you receive—never promotional nudges or engagement bait."
+    }
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "Local-first note taking stored as plain Markdown files on your own device—no cloud lock-in, no streaks.",
+    "refuses": {
+      "roach_motel": "Every note lives in an open folder of plain text files you can move or leave with at any moment.",
+      "streaks": "No daily writing streaks or guilt badges—it waits quietly until you actually have something to write.",
+      "nagging_prompts": "Core features stay free and uninterrupted without recurring upgrade popups."
+    }
+  },
+  {
+    "id": "firefox",
+    "name": "Firefox",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "Independent, nonprofit-backed browser with Enhanced Tracking Protection enabled out of the box.",
+    "refuses": {
+      "dynamic_retargeting": "Blocks cross-site tracking cookies, social trackers, and fingerprinters by default.",
+      "privacy_zuckering": "Privacy controls are plain-language and accessible in one click via the address-bar shield.",
+      "prechecked_consent": "Does not silently opt you into ad-measurement frameworks built around selling browsing behavior."
+    }
+  },
+  {
+    "id": "bitwarden",
+    "name": "Bitwarden",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "Open-source, independently audited password manager with transparent pricing and clean data export.",
+    "refuses": {
+      "roach_motel": "Full vault export takes two clicks in standard JSON or CSV—zero vendor lock-in.",
+      "asymmetric_friction": "Upgrading or canceling a plan is straightforward with no retention maze.",
+      "nagging_prompts": "The free tier covers unlimited passwords across unlimited devices without constant upgrade banners."
+    }
+  },
+  {
+    "id": "lichess",
+    "name": "Lichess",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "100% free, open-source, donation-funded chess platform with zero ads, zero paywalls, and zero dark patterns.",
+    "refuses": {
+      "premium_currency_confusion": "No gems, coins, energy bars, or pay-to-unlock puzzle limits—every feature is free forever.",
+      "rewarded_ads": "Never asks you to watch a 30-second video ad to analyze a game or keep playing.",
+      "nagging_prompts": "No popup bundles, countdown sales, or subscription upsells between matches."
+    }
+  },
+  {
+    "id": "vlc",
+    "name": "VLC Media Player",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "Nonprofit open-source media player that plays your files locally with zero ads, zero telemetry, and no feed.",
+    "refuses": {
+      "frictionless_autoplay": "When your video or album ends, playback simply stops—no algorithm queues up the next hit.",
+      "rabbit_hole_recommendations": "No recommendation engine trying to stretch a 10-minute clip into a 3-hour binge.",
+      "privacy_zuckering": "Zero user tracking, zero account requirement, and zero data harvesting."
+    }
+  },
+  {
+    "id": "libby",
+    "name": "Libby",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "Free ebooks and audiobooks from your public library—no ads, no subscription traps, and no algorithmic feed.",
+    "refuses": {
+      "infinite_scroll": "Books have real endings and natural stopping points instead of an endless dopamine stream.",
+      "forced_continuity": "Borrowed titles return themselves automatically—never a late fee or sneaky auto-renewal.",
+      "dynamic_retargeting": "No ad network tracking what you read or following you across the web."
+    }
+  },
+  {
+    "id": "kagi",
+    "name": "Kagi",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "Ad-free, tracker-free subscription search engine aligned with getting you the right answer fast.",
+    "refuses": {
+      "sponsored_steering": "Zero paid search ads—results are never auctioned to the highest bidder above organic links.",
+      "dynamic_retargeting": "Never logs your search history to build an advertising profile.",
+      "native_ads": "Clean results without disguised affiliate blocks or SEO-farm clutter."
+    }
+  },
+  {
+    "id": "bluesky",
+    "name": "Bluesky",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "Open-protocol social network where chronological 'Following' is first-class and you can swap algorithms or move servers.",
+    "refuses": {
+      "home_feed_detour": "Lets you pin your chronological Following feed as default instead of forcing an algorithmic detour.",
+      "filter_bubble": "Supports custom user-chosen feeds and composable moderation rather than one black-box engagement algorithm.",
+      "roach_motel": "Built on the open AT Protocol so your handle and social graph aren't trapped in one company's walled garden."
+    }
+  },
+  {
+    "id": "organic_maps",
+    "name": "Organic Maps",
+    "respectful": true,
+    "manipulationPercentage": "Low",
+    "tacticIds": [],
+    "respectNote": "Free, open-source offline maps powered by OpenStreetMap with zero location tracking and zero promoted pins.",
+    "refuses": {
+      "sponsored_steering": "Never injects paid restaurant or retail pins into your map or route suggestions.",
+      "privacy_zuckering": "Works completely offline with zero telemetry, zero ads, and no account required.",
+      "bait_notifications": "Never pings you to review places you walked past or promote nearby businesses."
+    }
   }
 ]
