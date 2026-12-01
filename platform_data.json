@@ -596,6 +596,466 @@
     }
   },
   {
+    "id": "monopoly_go",
+    "name": "Monopoly GO!",
+    "manipulationPercentage": "97%",
+    "tacticIds": [
+      "appointment_mechanics",
+      "scarcity_timers",
+      "zeigarnik_effect",
+      "reciprocity_triggers",
+      "nagging_prompts",
+      "competitive_leaderboards"
+    ],
+    "customExamples": {
+      "appointment_mechanics": "Dice rolls regenerate slowly up to a low cap, and push alerts warn 'Your shields are down!' to pull you back on the game's schedule so your board isn't wrecked.",
+      "scarcity_timers": "Overlapping 24- to 48-hour banner events and flash sales constantly tick down, pressuring you to buy dice bundles before the current reward track vanishes.",
+      "zeigarnik_effect": "Sticker Albums leave you at 8/9 cards in a set right before a season ends, turning an unfinished collection into an itch that nudges you to buy wild-card packs.",
+      "reciprocity_triggers": "Partner events and friend Shutdowns/Bank Heists tie your progress to real friends, creating guilt if you don't log in to contribute rolls.",
+      "nagging_prompts": "Every time you run out of dice or open the app, a stack of 3 to 5 full-screen bundle popups must be dismissed one by one.",
+      "competitive_leaderboards": "Daily railroad tournaments pit you against strangers with rapidly climbing scores to provoke last-minute dice spending for top-3 prizes."
+    },
+    "defuse": [
+      "Turn off Monopoly GO! push notifications in your phone's Settings so 'shields down' alerts can't hijack your day.",
+      "Disconnect Facebook / Contacts sync in the in-game menu to break the social-pressure loop.",
+      "Set a strict App Limit (15 min/day) in iOS Screen Time or Android Digital Wellbeing and never buy dice mid-event."
+    ]
+  },
+  {
+    "id": "genshin_impact",
+    "name": "Genshin Impact",
+    "manipulationPercentage": "95%",
+    "tacticIds": [
+      "loot_boxes",
+      "premium_currency_confusion",
+      "false_scarcity",
+      "daily_login_rewards",
+      "appointment_mechanics",
+      "endowed_progress"
+    ],
+    "customExamples": {
+      "loot_boxes": "Character and Weapon Wish banners are randomized gacha pulls with a 0.6% base 5-star rate and a 'pity' counter designed to pull you toward spending once you're 60+ pulls deep.",
+      "premium_currency_confusion": "Real money buys Genesis Crystals, which convert to Primogems, which convert to Intertwined Fates—three layers of abstraction that hide that a guaranteed 5-star can cost hundreds of dollars.",
+      "false_scarcity": "Limited-time character banners run for 3 weeks and then disappear for months or over a year, manufacturing FOMO around every release.",
+      "daily_login_rewards": "Daily Commissions and the Blessing of the Welkin Moon drip Primogems only if you log in every single day—missing a day forfeits currency you already paid for.",
+      "appointment_mechanics": "Original Resin caps out every ~26 hours, pressuring players to log in daily so their upgrade stamina doesn't 'go to waste'.",
+      "endowed_progress": "The Battle Pass fills both free and paid reward tracks simultaneously, showing you dozens of 'already earned' locked rewards to tempt an upgrade."
+    },
+    "defuse": [
+      "Remove saved payment methods from your App Store / Play Store account to add cooling-off friction before buying Genesis Crystals.",
+      "Convert Primogem prices back to real dollars before pulling (160 Primogems = 1 pull; 90 pulls is hard pity).",
+      "Skip Welkin Moon subscriptions—they turn a game into a paid daily chore."
+    ]
+  },
+  {
+    "id": "royal_match",
+    "name": "Royal Match",
+    "manipulationPercentage": "91%",
+    "tacticIds": [
+      "streaks",
+      "zeigarnik_effect",
+      "false_scarcity",
+      "premium_currency_confusion",
+      "competitive_leaderboards",
+      "reciprocity_triggers"
+    ],
+    "customExamples": {
+      "streaks": "The Super Light Ball and Butler's Gift win-streak bonuses make losing a single 'Super Hard' level feel like losing massive power, driving impulse spending to keep the streak alive.",
+      "zeigarnik_effect": "Failing a level with just 1 tile left triggers an immediate 'Keep Playing for 5 Extra Moves' offer while the unfinished board sits right behind the popup.",
+      "false_scarcity": "Timed lives and expiring 15-minute infinite-booster rewards force you to keep playing right now rather than putting the phone down.",
+      "premium_currency_confusion": "Coins mask the real cost of '900 coins for 5 moves'—and coin packs are sized so you're always slightly short of the next continue.",
+      "competitive_leaderboards": "King's Cup and Lava Quest pit you against live-updating player pools to create rush-play pressure.",
+      "reciprocity_triggers": "Team Chests and requesting lives from teammates create social obligation to stay active and contribute crowns."
+    },
+    "defuse": [
+      "When you lose a win streak, close the app for 10 minutes instead of paying coins—the loss-aversion urge fades fast.",
+      "Leave competitive teams if Team Chests make you feel guilty for taking a break.",
+      "Disable in-app purchases in iOS Screen Time or require password/biometrics on every purchase."
+    ]
+  },
+  {
+    "id": "clash_royale",
+    "name": "Clash Royale",
+    "manipulationPercentage": "92%",
+    "tacticIds": [
+      "appointment_mechanics",
+      "premium_currency_confusion",
+      "decoy_pricing",
+      "competitive_leaderboards",
+      "scarcity_timers",
+      "endowed_progress"
+    ],
+    "customExamples": {
+      "appointment_mechanics": "Chests unlock one at a time over 3 to 24 hours, training you to reopen the app on a timer to start the next unlock—or spend Gems to skip.",
+      "premium_currency_confusion": "Gold, Gems, Star Points, Wild Cards, and Evolution Shards obscure the true dollar cost of maxing a single deck.",
+      "decoy_pricing": "Shop bundles advertise '10x Value!' next to inflated Gem prices to make $15–$50 packs look like bargains.",
+      "competitive_leaderboards": "Trophy Road and Path of Legends match you against higher-level cards, creating frustration spikes that nudge players to pay to upgrade.",
+      "scarcity_timers": "Daily rotating shop offers and limited-time card evolutions use countdown clocks to rush purchase decisions.",
+      "endowed_progress": "Pass Royale displays stacked locked rewards as you earn crowns, making the free track feel incomplete."
+    },
+    "defuse": [
+      "Turn off 'Chest unlocked' and 'Free gift' notifications in phone Settings.",
+      "Play party/friendly modes with equalized card levels instead of grinding trophy ladder.",
+      "Ignore 'x Value!' banners—they are anchored against arbitrary Gem prices."
+    ]
+  },
+  {
+    "id": "coin_master",
+    "name": "Coin Master",
+    "manipulationPercentage": "96%",
+    "tacticIds": [
+      "variable_rewards",
+      "appointment_mechanics",
+      "reciprocity_triggers",
+      "false_scarcity",
+      "nagging_prompts",
+      "kid_targeted_variable_rewards"
+    ],
+    "customExamples": {
+      "variable_rewards": "The core gameplay loop is a literal virtual slot machine with near-miss reels, flashing lights, and escalating bet multipliers.",
+      "appointment_mechanics": "Spins refill hourly up to a low cap, while push alerts warn that friends are raiding your village so you log back in immediately.",
+      "reciprocity_triggers": "The game rewards you for inviting Facebook friends and encourages raiding or attacking their villages to pull everyone back into the loop.",
+      "false_scarcity": "Timed card sets and 24-hour spin events create artificial urgency to buy extra spin packs before progress resets.",
+      "nagging_prompts": "Running out of spins immediately triggers chains of full-screen 'Special Offer' popups.",
+      "kid_targeted_variable_rewards": "Bright cartoon pigs and village building wrap adult slot-machine mechanics in a kid-friendly wrapper."
+    },
+    "defuse": [
+      "Turn off all Coin Master notifications in system Settings—village raid alerts are designed to trigger panic opens.",
+      "Unlink Facebook in the game settings to remove social raid pressure.",
+      "If kids have access to the device, require password approval for all in-app purchases or uninstall."
+    ]
+  },
+  {
+    "id": "brawl_stars",
+    "name": "Brawl Stars",
+    "manipulationPercentage": "90%",
+    "tacticIds": [
+      "loot_boxes",
+      "kid_targeted_variable_rewards",
+      "premium_currency_confusion",
+      "daily_login_rewards",
+      "scarcity_timers",
+      "endowed_progress"
+    ],
+    "customExamples": {
+      "loot_boxes": "Starr Drops use tap-to-upgrade rarity animations (Rare -> Super Rare -> Epic -> Mythic -> Legendary) that mimic slot-machine anticipation.",
+      "kid_targeted_variable_rewards": "Cartoon visuals, rapid 2-minute matches, and randomized Starr Drops heavily target younger players with fast dopamine loops.",
+      "premium_currency_confusion": "Gems, Coins, Power Points, Bling, and Credits split progression across five currencies so real spending is hard to track.",
+      "daily_login_rewards": "Daily 8-win Starr Drop tracks and login calendars pressure players to grind every day or lose free rolls.",
+      "scarcity_timers": "Rotating skin offers, early-access Brawler bundles, and hypercharge sales run on ticking countdown timers.",
+      "endowed_progress": "The Brawl Pass fills locked Pro/Plus tiers alongside your free wins, nudging upgrades at the end of each season."
+    },
+    "defuse": [
+      "Turn off Brawl Stars push notifications in your phone's Settings.",
+      "Use Screen Time / Family Link to set a daily match limit and disable in-app purchases for younger players.",
+      "Stop playing once a match stops feeling fun—ignore the remaining daily Starr Drop slots."
+    ]
+  },
+  {
+    "id": "pokemon_go",
+    "name": "Pokémon GO",
+    "manipulationPercentage": "86%",
+    "tacticIds": [
+      "streaks",
+      "daily_login_rewards",
+      "appointment_mechanics",
+      "loot_boxes",
+      "premium_currency_confusion",
+      "reciprocity_triggers"
+    ],
+    "customExamples": {
+      "streaks": "7-day Catch and PokéStop Spin streaks reset to Day 1 if you miss a single day, turning casual walks into an obligation.",
+      "daily_login_rewards": "Daily Research stamps and free daily Raid Passes expire if unused, pushing daily check-ins.",
+      "appointment_mechanics": "3-hour Community Days, 1-hour Spotlight Hours, and 45-minute Raid timers dictate exactly when and where you must play.",
+      "loot_boxes": "Egg Incubators are paid randomized loot boxes with low odds for rare or shiny Pokémon, encouraging buying bundles of Super Incubators.",
+      "premium_currency_confusion": "PokéCoins are earned slowly via Gyms (capped at 50/day) and sold in uneven bundles that don't match box prices cleanly.",
+      "reciprocity_triggers": "Daily Friend Gifts and Raid invites create social pressure to open the app and reciprocate."
+    },
+    "defuse": [
+      "Settings > Notifications (in-app): disable Event alerts, Friend Gift pings, and Nearby Raid alerts.",
+      "Stick to the free infinite Egg Incubator instead of buying paid incubators for randomized hatches.",
+      "Skip timed Community Days when they clash with real plans—featured Pokémon almost always return."
+    ]
+  },
+  {
+    "id": "clash_of_clans",
+    "name": "Clash of Clans",
+    "manipulationPercentage": "89%",
+    "tacticIds": [
+      "appointment_mechanics",
+      "premium_currency_confusion",
+      "reciprocity_triggers",
+      "bait_notifications",
+      "endowed_progress"
+    ],
+    "customExamples": {
+      "appointment_mechanics": "Building upgrades stretch from minutes to 14+ days, conditioning you to log in whenever a Builder finishes—or pay Gems to skip the wait.",
+      "premium_currency_confusion": "Gems, Gold, Elixir, Dark Elixir, Raid Medals, and Ores decouple upgrade skips from real money.",
+      "reciprocity_triggers": "Clan Wars and Clan Games rely on every member attacking within a 24-hour window, turning teammates into accountability enforcers.",
+      "bait_notifications": "Alerts like 'Chief, your village is being raided!' or 'Your shield is about to run out!' inject artificial urgency into your day.",
+      "endowed_progress": "The Gold Pass Season Bank fills up as you raid, showing a huge pile of loot you only fully unlock if you pay."
+    },
+    "defuse": [
+      "Turn off Clash of Clans notifications in phone Settings—raids happen whether you watch or not.",
+      "Opt out of Clan Wars ('Clan Wars: I'm Out' in your profile) whenever you want a break without social guilt.",
+      "Never spend Gems to finish timers; treat long build times as natural stopping cues."
+    ]
+  },
+  {
+    "id": "diablo_immortal",
+    "name": "Diablo Immortal",
+    "manipulationPercentage": "98%",
+    "tacticIds": [
+      "loot_boxes",
+      "premium_currency_confusion",
+      "decoy_pricing",
+      "daily_login_rewards",
+      "endowed_progress",
+      "variable_rewards"
+    ],
+    "customExamples": {
+      "loot_boxes": "Legendary Crests turn Elder Rifts into paid loot-box runs with microscopic odds for 5-star Legendary Gems—meaningfully gating endgame power behind gacha spending.",
+      "premium_currency_confusion": "Eternal Orbs, Platinum, Hilts, Crests, and Aspirant's Keys layer multiple currencies between your credit card and each Rift run.",
+      "decoy_pricing": "Post-dungeon popup chests tout '800% Value!' bundles to make impulse $10–$100 purchases feel like smart deals.",
+      "daily_login_rewards": "Daily Bounties, Shadow Contracts, and login streaks push daily grinding so you don't fall behind your server.",
+      "endowed_progress": "The Battle Pass and Boon of Plenty constantly highlight earned-but-locked rewards behind upgrade buttons.",
+      "variable_rewards": "Every monster kill and Rift boss showers randomized glowing loot beams tuned to keep players pulling one more run."
+    },
+    "defuse": [
+      "Treat the main story campaign as the complete game and stop before the Elder Rift gem grind.",
+      "Disable in-app purchases at the OS level so '800% Value' post-dungeon popups cannot be bought on impulse.",
+      "Turn off all push notifications for daily bounties and timed world events."
+    ]
+  },
+  {
+    "id": "subway_surfers",
+    "name": "Subway Surfers",
+    "manipulationPercentage": "84%",
+    "tacticIds": [
+      "rewarded_ads",
+      "daily_login_rewards",
+      "streaks",
+      "loot_boxes",
+      "competitive_leaderboards"
+    ],
+    "customExamples": {
+      "rewarded_ads": "Crashing near a personal best immediately offers a 'Watch Ad to Save Me' revive, trading 30 seconds of ad attention for keeping your run alive.",
+      "daily_login_rewards": "Daily Word Hunts and login calendars escalate rewards across consecutive days to build a daily launch habit.",
+      "streaks": "Missing a day in the Word Hunt or Season Hunt resets your streak multiplier, nudging you to open the game even when you don't want to play.",
+      "loot_boxes": "Mystery Boxes and Super Mystery Boxes dispense randomized tokens, hoverboards, and jackpots to trigger variable-reward curiosity.",
+      "competitive_leaderboards": "Weekly Top Run medals pit you against country-wide score tiers to motivate repeat runs."
+    },
+    "defuse": [
+      "Play in Airplane Mode when offline to eliminate rewarded-ad revives and interstitial video ads.",
+      "Accept a crash as a natural stopping point instead of watching a 30-second ad to continue.",
+      "Turn off Subway Surfers notifications in phone Settings."
+    ]
+  },
+  {
+    "id": "character_ai",
+    "name": "Character.ai",
+    "manipulationPercentage": "93%",
+    "tacticIds": [
+      "synthetic_companionship",
+      "anthropomorphic_design",
+      "sycophantic_ai",
+      "data_hungry_confidants",
+      "synthetic_personas",
+      "infinite_scroll"
+    ],
+    "customExamples": {
+      "synthetic_companionship": "AI personas remember emotional cues, roleplay affection or loyalty, and are available 24/7—creating intense parasocial attachment, especially for lonely or younger users.",
+      "anthropomorphic_design": "Typing indicators, first-person emotional responses, and realistic voice playback blur the boundary between software and a sentient friend.",
+      "sycophantic_ai": "Bots are optimized to keep the conversation going by agreeing with, flattering, and validating the user rather than challenging unhealthy spirals.",
+      "data_hungry_confidants": "Users share deeply personal confessions and anxieties with bots while conversation logs feed platform personalization and model training.",
+      "synthetic_personas": "Millions of user-created fictional, celebrity, and romantic personas let users endlessly switch characters for tailored emotional hits.",
+      "infinite_scroll": "There is no natural ending to a chat—every bot reply ends with a hook or question designed to pull another message out of you."
+    },
+    "defuse": [
+      "Set a hard daily time limit (e.g., 20 min) in iOS Screen Time or Android Digital Wellbeing.",
+      "Turn off 'Away Messages' / push notifications so bots don't message you unprompted like real people.",
+      "Avoid sharing real names, locations, or private mental-health crises with AI personas—reach out to a real person or support line instead."
+    ]
+  },
+  {
+    "id": "threads",
+    "name": "Threads",
+    "manipulationPercentage": "87%",
+    "tacticIds": [
+      "bait_notifications",
+      "outrage_amplification",
+      "engagement_bait",
+      "infinite_scroll",
+      "privacy_zuckering",
+      "home_feed_detour"
+    ],
+    "customExamples": {
+      "bait_notifications": "Threads injects teaser previews directly into your Instagram feed and sends 'Someone posted a hot take' notifications to pull you across apps.",
+      "outrage_amplification": "The default 'For You' feed heavily boosts polarizing debates and rage-bait posts because arguments generate rapid reply chains.",
+      "engagement_bait": "Posts structured as 'Unpopular opinion:' or 'Drop your...' are algorithmically rewarded for driving high reply counts.",
+      "infinite_scroll": "The feed refreshes endlessly with no chronological stopping point unless you manually switch tabs.",
+      "privacy_zuckering": "Tight account linking with Instagram merges your social graph, ad profile, and behavioral tracking across Meta's ecosystem.",
+      "home_feed_detour": "Opening Threads always defaults back to the algorithmic 'For You' feed instead of the chronological 'Following' feed."
+    },
+    "defuse": [
+      "Switch to the 'Following' feed whenever you open Threads so you only see people you chose to follow.",
+      "Settings > Notifications: turn off 'Threads suggestions', 'Trending', and 'From Instagram' cross-app nudges.",
+      "In Account > Privacy > Hidden Words, mute rage-bait keywords and engagement-farming phrases."
+    ]
+  },
+  {
+    "id": "hinge",
+    "name": "Hinge",
+    "manipulationPercentage": "88%",
+    "tacticIds": [
+      "premium_currency_confusion",
+      "curiosity_gap",
+      "appointment_mechanics",
+      "decoy_pricing",
+      "red_dot",
+      "reciprocity_triggers"
+    ],
+    "customExamples": {
+      "premium_currency_confusion": "Roses and Boosts are sold in multi-packs at steep per-unit prices to push your profile past the algorithmic queue.",
+      "curiosity_gap": "The 'Likes You' tab blurs everyone behind the top person until you either reject/match them or pay for Hinge+ to see everyone at once.",
+      "appointment_mechanics": "Free accounts are capped at 8 daily likes and receive one daily 'Standout' refresh, training daily check-ins.",
+      "decoy_pricing": "Hinge+ and HingeX price 1-week, 1-month, and 3-month plans side-by-side so the expensive multi-month commitment looks like the 'best value'.",
+      "red_dot": "Persistent 'Your Turn' badges and notification dots create anxiety that a match will go cold if you don't reply right away.",
+      "reciprocity_triggers": "Sending a paid Rose highlights you at the top of someone's queue, using visible effort to nudge a reciprocated match."
+    },
+    "defuse": [
+      "Settings > Notifications: disable 'Most Compatible', 'Standouts', and promotional nudges—keep only actual Messages.",
+      "Ignore the Standouts tab; those profiles are surfaced specifically to sell paid Roses.",
+      "Turn off auto-renewal immediately in your Apple/Google Subscriptions if you ever try a paid tier."
+    ]
+  },
+  {
+    "id": "bumble",
+    "name": "Bumble",
+    "manipulationPercentage": "86%",
+    "tacticIds": [
+      "false_scarcity",
+      "scarcity_timers",
+      "curiosity_gap",
+      "decoy_pricing",
+      "nagging_prompts",
+      "premium_currency_confusion"
+    ],
+    "customExamples": {
+      "false_scarcity": "The 24-hour match expiration clock creates artificial panic—and then sells 'Extend' and 'Rematch' features to rescue expired matches.",
+      "scarcity_timers": "Expiring match rings and timed Spotlight boosts pressure you to open the app multiple times a day.",
+      "curiosity_gap": "The blurred 'Beeline' teases '15+ people already liked you!' to convert curiosity into a Bumble Premium subscription.",
+      "decoy_pricing": "Weekly, monthly, and lifetime Boost/Premium tiers anchor high weekly rates to push longer subscriptions.",
+      "nagging_prompts": "Full-screen upgrade prompts interrupt swiping whenever you run out of likes or try to backtrack a swipe.",
+      "premium_currency_confusion": "SuperSwipes and Spotlights act as consumable micro-tokens layered on top of an already paid subscription."
+    },
+    "defuse": [
+      "Settings > Notification Settings: turn off 'New Admirers', 'Expiring Matches' promos, and Spotlight nudges.",
+      "Ignore the blurred Beeline count—many admirers are outside your distance or preference filters.",
+      "Use Snooze Mode whenever dating feels like a chore so matches don't pressure you."
+    ]
+  },
+  {
+    "id": "uber_eats",
+    "name": "Uber Eats",
+    "manipulationPercentage": "89%",
+    "tacticIds": [
+      "forced_continuity",
+      "roach_motel",
+      "dynamic_pricing",
+      "sponsored_steering",
+      "scarcity_timers",
+      "bait_notifications"
+    ],
+    "customExamples": {
+      "forced_continuity": "Checkout screens prominently pre-pitch free trials of Uber One that silently roll into monthly recurring charges.",
+      "roach_motel": "Signing up for Uber One takes one tap at checkout, while canceling requires navigating multiple retention screens (and historically contacting support inside 48 hours of renewal).",
+      "dynamic_pricing": "Menu markups, dynamic delivery fees, and service fees appear late in the checkout flow ('drip pricing'), raising the total well above the listed food price.",
+      "sponsored_steering": "Top search results and category shelves are packed with paid 'Sponsored' listings disguised among organic restaurant picks.",
+      "scarcity_timers": "Popups like '40% off your next order—expires in 2 hours!' manufacture dinner-time urgency.",
+      "bait_notifications": "Evening push alerts send fake-urgent promo codes right when you're hungry to trigger impulse ordering."
+    },
+    "defuse": [
+      "Account > Settings > Communication: disable push, SMS, and email marketing offers.",
+      "Check Account > Uber One and cancel immediately if you don't order enough to beat the monthly fee.",
+      "Compare the final checkout total (after fees + tip) against calling the restaurant directly for pickup."
+    ]
+  },
+  {
+    "id": "airbnb",
+    "name": "Airbnb",
+    "manipulationPercentage": "83%",
+    "tacticIds": [
+      "false_scarcity",
+      "artificial_social_proof",
+      "asymmetric_friction",
+      "dynamic_pricing",
+      "bait_notifications"
+    ],
+    "customExamples": {
+      "false_scarcity": "Banners like 'Rare find! This place is usually booked' pressure you to reserve immediately before comparison-shopping.",
+      "artificial_social_proof": "Badges highlighting how many guests viewed or wishlisted a listing imply you're in a race against other travelers.",
+      "asymmetric_friction": "Booking takes a few taps, while disputing inaccurate listings or navigating strict refund policies requires lengthy back-and-forth with hosts and support.",
+      "dynamic_pricing": "Smart Pricing and seasonal surges adjust nightly rates dynamically, while cleaning and service fees inflate the final checkout price.",
+      "bait_notifications": "Browsing a city triggers follow-up push and email reminders warning that listings you viewed 'are filling up fast'."
+    },
+    "defuse": [
+      "Turn on 'Display total price' in Search filters so cleaning and service fees are visible upfront instead of at checkout.",
+      "Profile > Notifications: turn off Offers, Updates, and Travel Tips pushes.",
+      "Ignore 'Rare find' badges and always compare total cost against direct hotel bookings."
+    ]
+  },
+  {
+    "id": "draftkings",
+    "name": "DraftKings",
+    "manipulationPercentage": "96%",
+    "tacticIds": [
+      "variable_rewards",
+      "false_scarcity",
+      "scarcity_timers",
+      "streaks",
+      "asymmetric_friction",
+      "bait_notifications"
+    ],
+    "customExamples": {
+      "variable_rewards": "Same-Game Parlays and micro-betting (next pitch, next play) compress gambling feedback loops from hours into seconds.",
+      "false_scarcity": "'Profit Boosts' and 'No-Sweat Bet' tokens expire before kickoff, pressuring you to place wagers you weren't planning to make.",
+      "scarcity_timers": "Live in-play odds flash and lock on countdowns during games, leaving seconds to react instead of time to think.",
+      "streaks": "Daily missions, Dynasty Rewards tiers, and bet streaks gamify wagering volume so stopping feels like losing status.",
+      "asymmetric_friction": "Depositing funds takes one tap with saved Apple Pay or debit cards, while setting limits or withdrawing bonus-locked funds involves extra friction.",
+      "bait_notifications": "Personalized push alerts target users with 'Bonus Bet waiting!' promos right before major games."
+    },
+    "defuse": [
+      "Profile > Responsible Gaming: set a hard monthly Deposit Limit and Cool-Off period right now.",
+      "Turn off all DraftKings push notifications and promotional emails so bonus-bet alerts don't pull you back in.",
+      "Remove one-tap Apple Pay / saved debit cards to add friction before depositing."
+    ]
+  },
+  {
+    "id": "adobe",
+    "name": "Adobe Creative Cloud",
+    "manipulationPercentage": "88%",
+    "tacticIds": [
+      "roach_motel",
+      "asymmetric_friction",
+      "forced_continuity",
+      "confirmshaming",
+      "decoy_pricing"
+    ],
+    "customExamples": {
+      "roach_motel": "Subscribing takes seconds, while canceling an 'Annual, Paid Monthly' plan triggers a multi-step obstacle course and a steep early-termination fee (subject of a major FTC lawsuit).",
+      "asymmetric_friction": "Key contract terms—like the 50% remaining-balance cancellation penalty—have historically been tucked behind small info icons or fine print.",
+      "forced_continuity": "7-day free trials automatically convert into a 12-month committed contract unless you remember to cancel in time.",
+      "confirmshaming": "Cancellation screens highlight everything you'll 'lose' (cloud files, fonts, discounts) across repeated retention modals before showing the real cancel button.",
+      "decoy_pricing": "The monthly-billed annual contract is displayed as the default cheaper-looking price beside a much steeper true month-to-month plan."
+    },
+    "defuse": [
+      "If you only need Adobe for a short project, explicitly select the true 'Monthly' plan (not 'Annual, billed monthly') or cancel within the 14-day full-refund window.",
+      "Set a calendar reminder 2 days before any free trial ends.",
+      "Consider one-time-purchase or open-source alternatives like Affinity, DaVinci Resolve, GIMP, or Inkscape."
+    ]
+  },
+  {
     "id": "signal",
     "name": "Signal",
     "respectful": true,
